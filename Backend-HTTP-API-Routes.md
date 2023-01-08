@@ -1,5 +1,3 @@
-# Backend HTTP API Routes
-
 The HTTP API has a uri base of: `/api/v1`.
 
 - [x] List of routes endpoints and a short description
